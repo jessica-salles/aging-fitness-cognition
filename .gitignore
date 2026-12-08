@@ -1,0 +1,10 @@
+# Real participant data must never be committed
+data/private/
+*.xlsx
+*.xls
+*.sav
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
